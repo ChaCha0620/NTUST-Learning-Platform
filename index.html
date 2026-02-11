@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>台科大學習交流平台</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <div class="header">
+      <input type="checkbox" id="nav-toggle" class="nav-check" />
+      <div class="wrap header-in">
+        <a href="index.html" class="logo">
+          <div class="logo-pic">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="logo-txt">
+            <div class="t1">台科大學習交流平台</div>
+            <div class="t2">NTUST Learning Platform</div>
+          </div>
+        </a>
+
+        <div class="nav">
+          <a href="#" class="link">
+            <i class="fa-solid fa-graduation-cap"></i> 新生懶人包
+          </a>
+          <a href="#" class="link">
+            <i class="fa-solid fa-book-open"></i> 課程交流
+          </a>
+          <a href="#" class="link"> <i class="fa-solid fa-book"></i> 二手書 </a>
+          <a href="#" class="link">
+            <i class="fa-solid fa-robot"></i> AI小幫手
+          </a>
+          <a href="#" class="link">
+            <i class="fa-regular fa-calendar"></i> 行事曆
+          </a>
+        </div>
+
+        <div class="right">
+          <button class="bell">
+            <i class="fa-regular fa-bell"></i>
+            <span class="num-badge">3</span>
+          </button>
+
+          <button class="user">
+            <div class="avatar">蔡</div>
+            <span class="name">蔡同學</span>
+          </button>
+          <label for="nav-toggle" class="menu-btn"
+            ><i class="fa-solid fa-bars"></i
+          ></label>
+        </div>
+      </div>
+      <div class="m-nav">
+        <a href="#" class="m-link"
+          ><i class="fa-solid fa-graduation-cap"></i> 新生懶人包</a
+        >
+        <a href="#" class="m-link"
+          ><i class="fa-solid fa-book-open"></i> 課程交流</a
+        >
+        <a href="#" class="m-link"><i class="fa-solid fa-book"></i> 二手書</a>
+        <a href="#" class="m-link"
+          ><i class="fa-solid fa-robot"></i> AI小幫手</a
+        >
+        <a href="#" class="m-link"
+          ><i class="fa-regular fa-calendar"></i> 行事曆</a
+        >
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div>
+      <!-- Banner -->
+      <div class="banner">
+        <div class="wrap">
+          <div class="b-grid">
+            <div class="b-left">
+              <div class="tag">#台科大學生自建平台</div>
+              <h1 class="h1-title">台科大學習交流平台</h1>
+              <p class="desc">
+                整合課程討論、二手書交易、AI智能助理與行事曆管理<br />讓學習更高效，生活更便利
+              </p>
+              <div class="badges">
+                <span class="badge-item"
+                  ><i class="fa-solid fa-shield-heart"></i> 校園帳號登入</span
+                >
+                <span class="badge-item"
+                  ><i class="fa-solid fa-bolt"></i> 即時討論</span
+                >
+                <span class="badge-item"
+                  ><i class="fa-solid fa-book"></i> 二手書媒合</span
+                >
+              </div>
+              <div class="stats">
+                <div class="stat">
+                  <div class="num">5,000+</div>
+                  <div class="label">活躍用戶</div>
+                </div>
+                <div class="stat">
+                  <div class="num">1,200+</div>
+                  <div class="label">課程討論</div>
+                </div>
+                <div class="stat">
+                  <div class="num">800+</div>
+                  <div class="label">二手書籍</div>
+                </div>
+              </div>
+            </div>
+            <div class="b-right">
+              <div class="card secondary">
+                <div class="c-title">本週行事</div>
+                <div class="row">
+                  <div class="date">11/15</div>
+                  <div>
+                    <div class="r-title">校慶運動會</div>
+                    <div class="r-meta">全天 ・ 綜合體育館</div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="date">11/20</div>
+                  <div>
+                    <div class="r-title">就業博覽會</div>
+                    <div class="r-meta">10:00 ・ 體育館一樓</div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="date">11/27</div>
+                  <div>
+                    <div class="r-title">期末補救教學</div>
+                    <div class="r-meta">14:00 ・ 教學大樓 201</div>
+                  </div>
+                </div>
+                <div class="more">
+                  <i class="fa-regular fa-calendar"></i> 查看完整行事曆
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 區塊1 -->
+      <div class="section1">
+        <div class="wrap">
+          <div class="head">
+            <h2 class="title">五大核心功能</h2>
+            <p class="sub">一站式解決學習與生活需求</p>
+          </div>
+
+          <div class="grid3">
+            <div class="box">
+              <div class="icon pink">
+                <!-- 新生懶人包 -->
+                <img class="core-icon" src="icons/1.png" alt="新生懶人包" />
+              </div>
+              <h3 class="b-title">新生懶人包</h3>
+              <p class="b-desc">開學必備攻略，從選課到生活全方位新生指南</p>
+              <a href="#" class="b-link"
+                >立即使用 <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+
+            <div class="box">
+              <div class="icon blue">
+                <!-- 課程交流 -->
+                <img class="core-icon" src="icons/2.png" alt="課程交流" />
+              </div>
+              <h3 class="b-title">課程交流</h3>
+              <p class="b-desc">同學分享上課筆記、討論考試重點、交流學習心得</p>
+              <a href="#" class="b-link"
+                >立即使用 <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+
+            <div class="box">
+              <div class="icon green">
+                <!-- 二手書交易 -->
+                <img class="core-icon" src="icons/3.png" alt="二手書交易" />
+              </div>
+              <h3 class="b-title">二手書交易</h3>
+              <p class="b-desc">買賣二手教科書，環保又省錢，支援校內面交</p>
+              <a href="#" class="b-link"
+                >立即使用 <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="box">
+              <div class="icon purple">
+                <!-- AI小幫手 -->
+                <img class="core-icon" src="icons/4.png" alt="AI小幫手" />
+              </div>
+              <h3 class="b-title">AI小幫手</h3>
+              <p class="b-desc">24小時智能客服，解答選課、畢業門檻等校務問題</p>
+              <a href="#" class="b-link"
+                >立即使用 <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+
+            <div class="box">
+              <div class="icon yellow">
+                <!-- 行事曆管理 -->
+                <img class="core-icon" src="icons/5.png" alt="行事曆管理" />
+              </div>
+              <h3 class="b-title">行事曆管理</h3>
+              <p class="b-desc">整合校務行事曆、課表活動，不錯過任何重要事項</p>
+              <a href="#" class="b-link"
+                >立即使用 <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 區塊2 -->
+      <div class="section2">
+        <div class="wrap">
+          <div class="head">
+            <h2 class="title">最新動態</h2>
+            <p class="sub">掌握平台最新資訊</p>
+          </div>
+          <div class="grid2">
+            <div class="news-box">
+              <div class="n-head">
+                <i class="fa-solid fa-chart-line"></i> 最新課程討論
+              </div>
+              <div class="n-item">
+                <span class="n-title">資料結構期中考重點整理</span
+                ><span class="n-time">2 小時前</span>
+              </div>
+              <div class="n-item">
+                <span class="n-title">線性代數作業討論</span
+                ><span class="n-time">4 小時前</span>
+              </div>
+              <div class="n-item">
+                <span class="n-title">計算機組織筆記分享</span
+                ><span class="n-time">6 小時前</span>
+              </div>
+            </div>
+            <div class="news-box">
+              <div class="n-head">
+                <i class="fa-solid fa-book"></i> 最新二手書刊登
+              </div>
+              <div class="n-item">
+                <span class="n-title">計算機概論 (第六版)</span
+                ><span class="n-time">1 小時前</span>
+              </div>
+              <div class="n-item">
+                <span class="n-title">微積分習題詳解</span
+                ><span class="n-time">3 小時前</span>
+              </div>
+              <div class="n-item">
+                <span class="n-title">Python 程式設計</span
+                ><span class="n-time">5 小時前</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 常見問題 -->
+      <div class="section3">
+        <div class="wrap">
+          <div class="head">
+            <div class="q-icon">
+              <i class="fa-regular fa-circle-question"></i>
+            </div>
+            <h2 class="title">常見問題</h2>
+            <p class="sub">快速了解平台使用資訊</p>
+          </div>
+          <div class="q-grid">
+            <details class="q-box">
+              <summary class="q-sum">
+                <span class="q-tag">Q1</span> 這個平台適用誰？
+                <i class="fa-solid fa-chevron-down arrow"></i>
+              </summary>
+              <div class="q-ans">
+                本平台專為台灣科技大學在校生設計，需使用校園帳號登入。提供課程交流、二手書買賣、AI小幫手、行事曆管理等功能。
+              </div>
+            </details>
+            <details class="q-box">
+              <summary class="q-sum">
+                <span class="q-tag">Q2</span> 需要登入才能使用嗎？
+                <i class="fa-solid fa-chevron-down arrow"></i>
+              </summary>
+              <div class="q-ans">
+                是的，為確保平台使用者皆為在校生並維護交易安全，所有功能都需要使用校園帳號登入後才能使用。
+              </div>
+            </details>
+            <details class="q-box">
+              <summary class="q-sum">
+                <span class="q-tag">Q3</span> 如何發布課程討論？
+                <i class="fa-solid fa-chevron-down arrow"></i>
+              </summary>
+              <div class="q-ans">
+                登入後進入「課程交流」頁面，點擊「發布討論」按鈕，選擇課程分類、填寫標題與內容即可發布。
+              </div>
+            </details>
+            <details class="q-box">
+              <summary class="q-sum">
+                <span class="q-tag">Q4</span> 二手書交易安全嗎？
+                <i class="fa-solid fa-chevron-down arrow"></i>
+              </summary>
+              <div class="q-ans">
+                建議採用校內面交方式。交易前請仔細檢查書況，並透過平台訊息功能確認細節，避免私下轉帳。
+              </div>
+            </details>
+            <details class="q-box">
+              <summary class="q-sum">
+                <span class="q-tag">Q5</span> AI小幫手能回答什麼？
+                <i class="fa-solid fa-chevron-down arrow"></i>
+              </summary>
+              <div class="q-ans">
+                AI小幫手可協助解答選課規則、畢業門檻、學分計算、課程時間、校園地圖導航等常見校務問題。
+              </div>
+            </details>
+            <details class="q-box">
+              <summary class="q-sum">
+                <span class="q-tag">Q6</span> 如何同步行事曆？
+                <i class="fa-solid fa-chevron-down arrow"></i>
+              </summary>
+              <div class="q-ans">
+                在「行事曆」頁面中，可以匯入課表或手動新增課程，系統會自動同步校務行事曆。
+              </div>
+            </details>
+            <details class="q-box">
+              <summary class="q-sum">
+                <span class="q-tag">Q7</span> 懶人包包含哪些內容？
+                <i class="fa-solid fa-chevron-down arrow"></i>
+              </summary>
+              <div class="q-ans">
+                新生懶人包整理了選課攻略、宿舍申請、校園生活指南、社團推薦、周邊美食地圖等資訊。
+              </div>
+            </details>
+            <details class="q-box">
+              <summary class="q-sum">
+                <span class="q-tag">Q8</span> 遇到不當內容怎麼辦？
+                <i class="fa-solid fa-chevron-down arrow"></i>
+              </summary>
+              <div class="q-ans">
+                每則貼文和留言都有「檢舉」功能，點擊後選擇檢舉原因即可。管理團隊會在
+                24 小時內審核處理。
+              </div>
+            </details>
+            <details class="q-box">
+              <summary class="q-sum">
+                <span class="q-tag">Q9</span> 有手機 App 嗎？
+                <i class="fa-solid fa-chevron-down arrow"></i>
+              </summary>
+              <div class="q-ans">
+                目前平台採用響應式網頁設計，在手機瀏覽器上即可流暢使用。未來將視使用者需求評估開發原生
+                App。
+              </div>
+            </details>
+            <details class="q-box">
+              <summary class="q-sum">
+                <span class="q-tag">Q10</span> 個人資料安全嗎？
+                <i class="fa-solid fa-chevron-down arrow"></i>
+              </summary>
+              <div class="q-ans">
+                平台遵守個資法規範，僅在必要範圍內使用您的資料。其他使用者僅能看到您的暱稱和公開資訊。
+              </div>
+            </details>
+          </div>
+          <div class="q-more">
+            還有其他問題？<a href="#" class="btn">聯絡客服</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="wrap">
+        <div class="f-grid">
+          <div class="f-info">
+            <div class="logo">
+              <div class="mark"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div>
+                <div class="t1">台科大學習交流平台</div>
+                <div class="t2">NTUST Learning Platform</div>
+              </div>
+            </div>
+            <p class="f-text">
+              台科大學習交流平台致力於提供學生便利的學習資源分享與交流環境。
+            </p>
+          </div>
+          <div class="f-links center-col">
+            <h4>聯絡我們</h4>
+            <ul>
+              <li>
+                <i class="fa-regular fa-envelope"></i> support@ntust-learn.tw
+              </li>
+              <li><i class="fa-solid fa-circle-exclamation"></i> 回報問題</li>
+            </ul>
+          </div>
+          <div class="f-links right-col">
+            <h4>追蹤我們</h4>
+            <div class="social">
+              <a href="#" class="s-icon"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" class="s-icon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="s-icon"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="copy">© 2026 台科大學習交流平台. 保留所有權利。</div>
+      </div>
+    </div>
+  </body>
+</html>
